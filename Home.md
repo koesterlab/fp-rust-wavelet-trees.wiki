@@ -15,7 +15,7 @@ Das Fachprojekt ist in vier Phasen gegliedert.
 1. [**Erlernen von Rust.**](Phase-1:-Rust) Dies geschieht durch das Studium des offiziellen Buchs gepaart mit praktischen Übungen.
 2. **Erarbeiten und Präsentation von Hintergrundwissen.** Dies geschieht in 3er-Gruppen.
 3. **Implementierung von Wavelet Trees als Rust-Bibliothek.** Dies geschieht ebenfalls in 3er-Gruppen, wobei die Gruppenmitglieder zuvor in unterschiedlichen Gruppen gewesen sein müssen.
-4. **Abschlusspräsentationen**
+4. **Abschlusspräsentationen.** Vorstellen von Implementierungsdetails, Herausforderungen und Design-Entscheidungen.
 
 | Tag | Thema |
 |-----|-------|
