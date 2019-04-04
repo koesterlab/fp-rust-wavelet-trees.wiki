@@ -1,6 +1,7 @@
 # Fachprojekt: Entwicklung einer Rust-Bibliothek am Beispiel von Wavelet Trees
 
 _Johannes Köster, TU Dortmund, SS 2019_
+
  Die Programmiersprache Rust erfreut sich in den letzten Jahren wachsender Beliebtheit. Neben tausenden Open-Source-Projekten erfolgt die derzeit stattfindende schrittweise Reimplementierung des Firefox-Browsers durch die Mozilla-Foundation in Rust. Des weiteren wurde Rust drei Jahre in Folge zur "most loved programming language" auf Stack Overflow gewählt. Ein Grund für diese Beliebtheit ist der Compiler von Rust, der es erlaubt Thread- und Speichersicherheit zur Kompilierzeit zu garantieren ohne Geschwindigkeitseinbußen hinnehmen zu müssen. Dies ist realisiert indem Speicherallokationen und -zugriffe einem neuartigen Konzept von "Ownership" und "Borrowing" unterworfen werden.
 
 Ziel des Fachprojekts ist, mittels Rust eine robuste und schnelle Implementierung von Wavelet Trees als Programmierbibliothek zu realisieren. Wavelet Trees sind eine Datenstruktur zur komprimierten Speicherung von Zeichenfolgen. Ursprünglich wurden Wavelet Trees bei der Volltextindizierung eingesetzt. Seitdem haben sich diverse andere Anwendungsgebiete ergeben. Sie können eingesetzt werden um u.a. Graphen, Permutationen, Mengen, binäre Relationen und numerische Sequenzen speichereffizient zu repräsentieren.
