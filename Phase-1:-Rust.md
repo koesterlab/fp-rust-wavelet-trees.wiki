@@ -1,6 +1,6 @@
 Zu Beginn des Fachprojekts werden die Grundlagen von Rust anhand von praktischen Übungen gelernt.
 Zunächst muss der Poolrechner für die folgenden Übungen eingerichtet werden.
-Dazu installieren Sie bitte den Paketmanager Conda, wie [hier](https://conda.io/docs/user-guide/install/linux.html#installing-on-linux) beschrieben. Wählen Sie die **Miniconda**-Variante und beantworten Sie alle Fragen mit **yes**.
+Dazu installieren Sie bitte den Paketmanager Conda, wie [hier](https://docs.conda.io/en/latest/miniconda.html) beschrieben. Wählen Sie die **Miniconda**-Variante und beantworten Sie alle Fragen mit **yes**.
 Danach installieren Sie bitte **Rust** (Der Rust-Compiler und relevante Tools) und **Exercism** (Ein Kommandozeilen-Tool zum Download von Übungen):
 
     conda install -c conda-forge rust exercism
