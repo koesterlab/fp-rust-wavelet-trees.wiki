@@ -19,16 +19,17 @@ Das Fachprojekt ist in vier Phasen gegliedert.
 
 | Tag | Thema |
 |-----|-------|
-| 5.04.2018 | Einführung, praktische Übungen |
-| 12.04.2018 | Praktische Übungen |
-| 03.05.2018 | Praktische Übungen / Vorbereitung der Vorträge |
-| 10.05.2018 | Vorbereitung der Vorträge |
-| 17.05.2018 | Vorträge (je 30min) |
-| 24.05.2018 | Implementierung der Rust-Bibliothek |
-| 31.05.2018 | Implementierung der Rust-Bibliothek |
-| 07.06.2018 | Implementierung der Rust-Bibliothek |
-| 14.06.2018 | Implementierung der Rust-Bibliothek |
-| 21.06.2018 | Implementierung der Rust-Bibliothek |
-| 28.06.2018 | Implementierung der Rust-Bibliothek |
-| 05.07.2018 | Vorbereitung der Abschlusspräsentationen |
-| 12.07.2018 | Abschlusspräsentationen |
+| 5.04.2019 | Einführung, praktische Übungen |
+| 12.04.2019 | Praktische Übungen |
+| 26.04.2019 | Praktische Übungen |
+| 03.05.2019 | Vorbereitung der Vorträge |
+| 10.05.2019 | Vorbereitung der Vorträge |
+| 17.05.2019 | Vorträge (je 30min) |
+| 24.05.2019 | Implementierung der Rust-Bibliothek |
+| 31.05.2019 | Implementierung der Rust-Bibliothek |
+| 07.06.2019 | Implementierung der Rust-Bibliothek |
+| 14.06.2019 | Implementierung der Rust-Bibliothek |
+| 21.06.2019 | Implementierung der Rust-Bibliothek |
+| 28.06.2019 | Implementierung der Rust-Bibliothek |
+| 05.07.2019 | Vorbereitung der Abschlusspräsentationen |
+| 12.07.2019 | Abschlusspräsentationen |
