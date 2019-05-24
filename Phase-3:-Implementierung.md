@@ -5,11 +5,11 @@ In dieser Phase wird gruppenweise eine Rust-Bibliothek für Wavelet-Trees implem
 
 | Gruppe | Mitglieder |
 | ------ | ---------- |
-| 1      |  |
-| 2      |  |
-| 3      |  |
-| 4      |  |
-| 5      |  |
+| 1      | Alwin, Florian, Josef, Mirco |
+| 2      | Achref, Kyle, Max, Alex M. |
+| 3      | Leonhard, Jan, Andreas |
+| 4      | Maximilian, Alex, Emmanuel |
+| 5      | Henri, Ingo, Niklas |
 
 # Funktionen
 
